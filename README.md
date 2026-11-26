@@ -1,6 +1,7 @@
 # AI Resume + Job Matcher
 
 <p align="center"><strong>A single-page, browser-only prototype that compares resume text with a sample job description and highlights matching skill keywords.</strong></p>
+**Live link:** [https://resume-insight-ai.netlify.app/](https://resume-insight-ai.netlify.app/)
 
 <p align="center">HTML · CSS · JavaScript · Local heuristic analysis</p>
 
@@ -9,6 +10,11 @@
 Paste resume text or select a text-based file, choose one of ten bundled sample jobs, or paste a custom job description. The page calculates a keyword-overlap score, groups matched and missing terms into skill categories, and displays a results breakdown.
 
 ## Architecture
+
+![AI-Resume-Job-Matcher-System architecture map](docs/images/ai-resume-job-matcher-system-architecture.png)
+
+[Architecture notes](docs/architecture.md) · [Editable SVG](docs/images/ai-resume-job-matcher-system-architecture.svg)
+
 
 ```mermaid
 flowchart LR
