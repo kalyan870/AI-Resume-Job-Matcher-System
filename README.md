@@ -1,5 +1,7 @@
 # AI Resume + Job Matcher
 
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2FAI-Resume-Job-Matcher-System-181717?style=flat-square&logo=github)](https://github.com/kalyan870/AI-Resume-Job-Matcher-System) [![Primary language](https://img.shields.io/badge/Primary%20language-HTML-2563eb?style=flat-square)](https://github.com/kalyan870/AI-Resume-Job-Matcher-System) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://resume-insight-ai.netlify.app/)
+
 <p align="center"><strong>A single-page, browser-only prototype that compares resume text with a sample job description and highlights matching skill keywords.</strong></p>
 **Live link:** [https://resume-insight-ai.netlify.app/](https://resume-insight-ai.netlify.app/)
 
