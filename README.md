@@ -7,6 +7,12 @@
 
 <p align="center">HTML · CSS · JavaScript · Local heuristic analysis</p>
 
+## Sample match preview
+
+This capture uses fictional resume text and one of the bundled sample roles. The keyword-overlap score is illustrative and is not a hiring recommendation.
+
+![Resume matcher sample result with matched and missing keyword categories](docs/screenshots/resume-job-match-sample.webp)
+
 ## Project overview
 
 Paste resume text or select a text-based file, choose one of ten bundled sample jobs, or paste a custom job description. The page calculates a keyword-overlap score, groups matched and missing terms into skill categories, and displays a results breakdown.
