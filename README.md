@@ -7,6 +7,12 @@
 
 <p align="center">HTML · CSS · JavaScript · Local heuristic analysis</p>
 
+## Live preview
+
+![Live screenshot of AI Resume + Job Matcher](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://resume-insight-ai.netlify.app/)
+
 ## Sample match preview
 
 This capture uses fictional resume text and one of the bundled sample roles. The keyword-overlap score is illustrative and is not a hiring recommendation.
